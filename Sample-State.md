@@ -13,7 +13,7 @@
         minimumNights: 1,
         price: 100,
         checkinTime: 10:00,
-        checkoutTime: 13:00pm,
+        checkoutTime: 13:00,
         elevation: 94,
         terrain: farm,
         weather: 56,
