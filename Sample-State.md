@@ -47,7 +47,7 @@
         checkOut: 5/15/2020,
       }
     },
-    bookings: {
+    Reviews: {
       3: {
         id: 3,
         userId: 8,
