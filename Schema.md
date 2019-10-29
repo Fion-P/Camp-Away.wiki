@@ -28,8 +28,8 @@
 | **`description`**    | text       | not null                       |
 | **`minimum_nights`** | integer    | not null                       |
 | **`price`**          | float      | not null, indexed              |
-| **`check_in_time`**  | time       | not null                       |
-| **`check_out_time`** | time       | not null                       |
+| **`checkin_time`**   | time       | not null                       |
+| **`checkout_time`**  | time       | not null                       |
 | **`elevation`**      | integer    | not null, indexed              |
 | **`terrain`**        | string     | not null, indexed              |
 | **`weather`**        | string     | not null, indexed              |
