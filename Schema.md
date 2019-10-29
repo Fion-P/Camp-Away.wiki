@@ -27,7 +27,7 @@
 | **`availability`**   | boolean    | not null, indexed              |
 | **`description`**    | text       | not null                       |
 | **`minimum_nights`** | integer    | not null                       |
-| **`price`**          | integer    | not null, indexed              |
+| **`price`**          | float      | not null, indexed              |
 | **`check_in_time`**  | time       | not null                       |
 | **`check_out_time`** | time       | not null                       |
 | **`elevation`**      | integer    | not null, indexed              |
