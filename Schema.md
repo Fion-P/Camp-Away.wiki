@@ -10,13 +10,18 @@
 | **`created_at`**      | datetime  | not null                  |
 | **`updated_at`**      | datetime  | not null                  |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+
 # Camps Table
 
 | Column Name          | Data Types | Details                        |
 |----------------------|------------|--------------------------------|
 | **`id`**             | integer    | not null, primary key          |
 | **`camp_name`**      | string     | not null, indexed, unique      |
-| **`user_id`**        | integer    | not null, indexed, foreign_key |
+| **`host_id`**        | integer    | not null, indexed, foreign_key |
 | **`location`**       | string     | not null, indexed              |
 | **`max_guests`**     | integer    | not null, indexed              |
 | **`availability`**   | boolean    | not null, indexed              |
@@ -26,7 +31,7 @@
 | **`elevation`**      | integer    | not null, indexed              |
 | **`terrain`**        | string     | not null, indexed              |
 | **`weather`**        | string     | not null, indexed              |
-| **`activities`**     | array      | not null                       |
+| **`activities`**     | text       | not null, array: true          |
 | **`portable_water`** | boolean    | not null, default: false       |
 | **`picnic_tables`**  | boolean    | not null, default: false       |
 | **`bins`**           | boolean    | not null, default: false       |
@@ -40,6 +45,9 @@
 | **`created_at`**     | datetime   | not null                       |
 | **`updated_at`**     | datetime   | not null                       |
 
+* `host_id` references to users
+
+
 # Bookings
 
 | Column Name        | Data Type | Details                        |
@@ -52,6 +60,8 @@
 | **`check_out`**    | string    | not null                       |
 | **`created_at`**   | datetime  | not null                       |
 | **`updated_at`**   | datetime  | not null                       |
+
+* `user_id` references to user booking 
 
 # Reviews
 
