@@ -28,12 +28,14 @@
         campfires: false,
         pets: false,
         lodgingType: cabin
+	}
+    },
     users: {
       15: {
         id: 15,
         username: "Chris H.",
         email: "chrish@gmail.com",        
-      },
+      }
     },
     bookings: {
       10: {
@@ -63,7 +65,7 @@
         body: "Stayed for a weekend, it was so fun!",
         recommends: true,
         thumbsUp: true
-      },
+      }
     }
   },
   ui: {
