@@ -46,7 +46,10 @@
 | **`updated_at`**     | datetime   | not null                       |
 
 * `host_id` references to users
-
+* `has_many` reviews
+* `has_many` bookings`
+* for type booleans, other than availability, true is if amenity is present
+* location refers to the area of the campground (address may be added later or modified)
 
 # Bookings
 
@@ -61,7 +64,10 @@
 | **`created_at`**   | datetime  | not null                       |
 | **`updated_at`**   | datetime  | not null                       |
 
-* `user_id` references to user booking 
+* `user_id` references to user booking
+* `belongs_to` user
+* `belongs_to` camp
+* index on `[:camp_id, :user_id, :check_in, :check_out, unique: true]`
 
 # Reviews
 
@@ -76,3 +82,8 @@
 | **`thumbs_up`**  | boolean   | not null, default: false       |
 | **`created_at`** | datetime  | not null                       |
 | **`updated_at`** | datetime  | not null                       |
+
+* `user_id` refers to review's author
+* `belongs_to` user aka the author
+* `camp_id` refers to the campsite being reviewed
+* `belongs_to` camp
