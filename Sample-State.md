@@ -1,57 +1,68 @@
+```
 {
   entities: {
     camps: {
       1: {
         id: 1,
         camp_name: "Rustic Sonoma Barn",
-        host_id: 15,
+        hostId: 15,
         location: Sonoma,
-        max_guests: 4,
+        maxGuests: 4,
         availability: false,
-        description: "The barn overlooks a beautiful field of flowers and yet just a 3-minute drive to               downtown Sonoma."
-        minimum_nights: 1,
+        description: "The barn overlooks a beautiful field of flowers."
+        minimumNights: 1,
         price: 100,
-        checkin_time: 10:00am,
-        checkout_time: 1:00pm,
+        checkinTime: 10:00am,
+        checkoutTime: 1:00pm,
         elevation: 94,
         terrain: farm,
-        weather:
-        activities:
-        portable_water:
-        picnic_tables:
-        bins:
-        kitchen:
-        showers:
-        wifi:
-        toilet:
-        campfires: 
-        pets:
-        lodging_type:
+        weather: 56,
+        activities: ["biking", "hiking"]
+        portableWater: true,
+        picnicTables: true,
+        bins: true,
+        kitchen: false,
+        showers: false,
+        wifi: false,
+        toilet: true,
+        campfires: false,
+        pets: false,
+        lodgingType: cabin
     users: {
       15: {
         id: 15,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        username: "Chris H.",
+        email: "chrish@gmail.com",        
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+    },
+    bookings: {
+      10: {
+        id: 10,
+        userId: 11,
+        campId: 1,
+        availability: false,
+        checkIn: 5/10/2020,
+        checkOut: 5/15/2020,
       }
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+    bookings: {
+      3: {
+        id: 3,
+        userId: 8,
+        campId: 1,
+        title: "Great Place",
+        body: "I loved it!",
+        recommends: true,
+        thumbsUp: true
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      17: {
+        id: 17,
+        userId: 20,
+        campId: 1,
+        title: "Best Getaway",
+        body: "Stayed for a weekend, it was so fun!",
+        recommends: true,
+        thumbsUp: true
       },
     }
   },
@@ -60,7 +71,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["Review title/body can't be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 11 }
 }
+```
