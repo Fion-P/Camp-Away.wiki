@@ -28,6 +28,8 @@
 | **`description`**    | text       | not null                       |
 | **`minimum_nights`** | integer    | not null                       |
 | **`price`**          | integer    | not null, indexed              |
+| **`check_in_time`**  | time       | not null                       |
+| **`check_out_time`** | time       | not null                       |
 | **`elevation`**      | integer    | not null, indexed              |
 | **`terrain`**        | string     | not null, indexed              |
 | **`weather`**        | string     | not null, indexed              |
@@ -47,7 +49,7 @@
 
 * `host_id` references to users
 * `has_many` reviews
-* `has_many` bookings`
+* `has_many` bookings
 * for type booleans, other than availability, true is if amenity is present
 * location refers to the area of the campground (address may be added later or modified)
 
@@ -59,8 +61,8 @@
 | **`camp_id`**      | integer   | not null, foreign key, indexed |
 | **`user_id`**      | integer   | not null, foreign key, indexed |
 | **`availability`** | boolean   | not null, default: false       |
-| **`check_in`**     | string    | not null                       |
-| **`check_out`**    | string    | not null                       |
+| **`check_in`**     | date      | not null                       |
+| **`check_out`**    | date      | not null                       |
 | **`created_at`**   | datetime  | not null                       |
 | **`updated_at`**   | datetime  | not null                       |
 
