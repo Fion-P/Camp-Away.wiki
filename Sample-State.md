@@ -12,8 +12,8 @@
         description: "The barn overlooks a beautiful field of flowers."
         minimumNights: 1,
         price: 100,
-        checkinTime: 10:00am,
-        checkoutTime: 1:00pm,
+        checkinTime: 10:00,
+        checkoutTime: 13:00pm,
         elevation: 94,
         terrain: farm,
         weather: 56,
