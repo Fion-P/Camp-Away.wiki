@@ -21,9 +21,14 @@
 
 * `/camp/:campId`
   * `CampShow`
-
-* `/camp/:campId/book`
-  * `CampBookingForm`
+    * `BookingCreateForm`
+    * `ReviewCreateForm`
+    * `ReviewIndex`
 
 * `/users/:userId`
   * `ProfileComponent`
+  * `BookingIndex`
+    * `BookingIndexItem`
+  * `BookingForm`
+    * Update/Destroy
+  * Only available to the current user
