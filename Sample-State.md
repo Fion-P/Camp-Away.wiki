@@ -4,7 +4,7 @@
     camps: {
       1: {
         id: 1,
-        camp_name: "Rustic Sonoma Barn",
+        campName: "Rustic Sonoma Barn",
         hostId: 15,
         location: Sonoma,
         maxGuests: 4,
