@@ -25,5 +25,5 @@
 
 ## `reviews`
 * `POST /api/reviews` - create a review
-* `PATCH /api/users/:userId/reviews/:id` - lets a user edit their review
-* `DELETE /api/users/:userId/reviews/:id` - lets a user delete their review
+* `PATCH /api/users/:user_id/reviews/:id` - lets a user edit their review
+* `DELETE /api/users/:user_id/reviews/:id` - lets a user delete their review
