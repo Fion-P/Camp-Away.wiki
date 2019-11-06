@@ -1,4 +1,4 @@
-# `users table`
+# `users`
 
 | Column Name           | Data Type | Details                   |
 |-----------------------|-----------|---------------------------|
@@ -17,7 +17,7 @@
 * index on `session_token, unique: true`
 
 
-# `camps table`
+# `camps`
 
 | Column Name          | Data Types | Details                        |
 |----------------------|------------|--------------------------------|
