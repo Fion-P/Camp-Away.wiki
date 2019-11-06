@@ -1,4 +1,4 @@
-# users table
+# `users table`
 
 | Column Name           | Data Type | Details                   |
 |-----------------------|-----------|---------------------------|
@@ -17,7 +17,7 @@
 * index on `session_token, unique: true`
 
 
-# camps table
+# `camps table`
 
 | Column Name          | Data Types | Details                        |
 |----------------------|------------|--------------------------------|
@@ -57,7 +57,7 @@
 * for type booleans, other than availability, true is if amenity is present
 * location refers to the area of the campground (address may be added later or modified)
 
-# bookings
+# `bookings`
 
 | Column Name        | Data Type | Details                        |
 |--------------------|-----------|--------------------------------|
@@ -75,7 +75,7 @@
 * `belongs_to` `camp`
 * index on `[:camp_id, :user_id, :check_in, :check_out, unique: true]`
 
-# reviews
+# `reviews`
 
 | Column Name      | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
