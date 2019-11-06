@@ -24,8 +24,8 @@
 | **`id`**             | integer    | not null, primary key          |
 | **`camp_name`**      | string     | not null, indexed, unique      |
 | **`host_id`**        | integer    | not null, indexed, foreign_key |
-| **`location`**       | string     | not null, indexed              |
-| **`longitude`**      | string     | not null, indexed              |
+| **`location`**       | float      | not null, indexed              |
+| **`longitude`**      | float      | not null, indexed              |
 | **`latitude`**       | string     | not null, indexed              |
 | **`max_guests`**     | integer    | not null, indexed              |
 | **`availability`**   | boolean    | not null, indexed              |
