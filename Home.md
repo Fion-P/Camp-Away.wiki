@@ -1,6 +1,6 @@
 Welcome to CampAway Wiki!
 
-[HipCamp Live](...)
+[HipCamp Live](https://camp-away-hipcamp.herokuapp.com/#/)
 
 * [MVP List](https://github.com/Fion-P/Full_Stack/wiki/MVP-List)
 * [Schema](https://github.com/Fion-P/Full_Stack/wiki/Schema)
