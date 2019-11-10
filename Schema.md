@@ -64,7 +64,7 @@
 | **`id`**           | integer   | not null, primary key          |
 | **`camp_id`**      | integer   | not null, foreign key, indexed |
 | **`user_id`**      | integer   | not null, foreign key, indexed |
-| **`availability`** | boolean   | not null, default: false       |
+| **`num_guests`**   | integer   | not null                       |
 | **`check_in`**     | date      | not null                       |
 | **`check_out`**    | date      | not null                       |
 | **`created_at`**   | datetime  | not null                       |
