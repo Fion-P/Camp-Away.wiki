@@ -84,8 +84,7 @@
 | **`camp_id`**       | integer   | not null, indexed, foreign key |
 | **`title`**         | string    | not null, indexed              |
 | **`body`**          | text      | not null                       |
-| **`recommends`**    | boolean   | not null, default: false       |
-| **`helpful_count`** | integer   | not null, default: false       |
+| **`helpful_count`** | integer   | default: 0                     |
 | **`created_at`**    | datetime  | not null                       |
 | **`updated_at`**    | datetime  | not null                       |
 
