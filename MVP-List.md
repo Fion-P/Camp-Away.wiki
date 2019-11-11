@@ -10,7 +10,7 @@ CampAway, a clone of HipCamp
      * camps location is shown through Google Maps
 4. Bookings (2 days)
      * logged in users can book available spots
-     * users who made the booking can update or delete the booking
+     * not logged in  users are redirected to login page
 5. Camps search (by location & availability) & Google Maps on search (3 days)
      * users can look up spots by location 
      * users can look up available spots 
