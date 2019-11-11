@@ -11,9 +11,9 @@ CampAway, a clone of HipCamp
 4. Bookings (2 days)
      * logged in users can book available spots
      * not logged in  users are redirected to login page
-5. Camps search (by location & availability) & Google Maps on search (3 days)
+5. Camps search (by location) & Google Maps on search (3 days)
      * users can look up spots by location 
-     * users can look up available spots 
+     * camps within a certain radius shows up 
 6. Reviews (2 days)
      * logged in users can leave a review
      * users who made the review can update or delete the review
