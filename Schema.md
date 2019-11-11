@@ -82,7 +82,6 @@
 | **`id`**            | integer   | not null, primary key          |
 | **`user_id`**       | integer   | not null, indexed, foreign key |
 | **`camp_id`**       | integer   | not null, indexed, foreign key |
-| **`title`**         | string    | not null, indexed              |
 | **`body`**          | text      | not null                       |
 | **`helpful_count`** | integer   | default: 0                     |
 | **`created_at`**    | datetime  | not null                       |
