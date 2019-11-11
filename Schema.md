@@ -77,17 +77,17 @@
 
 # `reviews`
 
-| Column Name      | Data Type | Details                        |
-|------------------|-----------|--------------------------------|
-| **`id`**         | integer   | not null, primary key          |
-| **`user_id`**    | integer   | not null, indexed, foreign key |
-| **`camp_id`**    | integer   | not null, indexed, foreign key |
-| **`title`**      | string    | not null, indexed              |
-| **`body`**       | text      | not null                       |
-| **`recommends`** | boolean   | not null, default: false       |
-| **`thumbs_up`**  | boolean   | not null, default: false       |
-| **`created_at`** | datetime  | not null                       |
-| **`updated_at`** | datetime  | not null                       |
+| Column Name         | Data Type | Details                        |
+|---------------------|-----------|--------------------------------|
+| **`id`**            | integer   | not null, primary key          |
+| **`user_id`**       | integer   | not null, indexed, foreign key |
+| **`camp_id`**       | integer   | not null, indexed, foreign key |
+| **`title`**         | string    | not null, indexed              |
+| **`body`**          | text      | not null                       |
+| **`recommends`**    | boolean   | not null, default: false       |
+| **`helpful_count`** | integer   | not null, default: false       |
+| **`created_at`**    | datetime  | not null                       |
+| **`updated_at`**    | datetime  | not null                       |
 
 * `user_id` refers to review's `author`
 * `belongs_to` `user` aka the `author`
